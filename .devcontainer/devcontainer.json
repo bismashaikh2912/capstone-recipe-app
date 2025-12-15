@@ -1,0 +1,17 @@
+{
+  "name": "Capstone Recipe App",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "forwardPorts": [5173, 4000],
+  "postCreateCommand": "cd backend && npm install && cd ../frontend && npm install"
+}
